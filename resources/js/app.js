@@ -2,14 +2,16 @@ import './bootstrap';
 import { createApp } from 'vue';
 import { createInertiaApp } from '@inertiajs/vue3';
 import { createPinia } from 'pinia';
+import { resolvePageComponent } from 'laravel-vite-plugin/inertia-helpers';
 
 createInertiaApp({
-    resolve: (name) => {
-        const pages = import.meta.glob('./Pages/**/*.vue');
-        return pages[`./Pages/${name}.vue`]();
-    },
+    resolve: (name) =>
+        resolvePageComponent(
+            `./Pages/${name}.vue`,
+            import.meta.glob('./Pages/**/*.vue')
+        ).then((module) => module.default),
     setup({ el, App, props, plugin }) {
-        const app = createApp(App);
+        const app = createApp(App, props);
         app.use(plugin);
         app.use(createPinia());
         app.mount(el);

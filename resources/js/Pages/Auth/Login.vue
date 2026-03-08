@@ -22,8 +22,9 @@ function submit() {
 
 <template>
   <GuestLayout>
-    <Head title="로그인" />
-    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8">
+    <div>
+      <Head title="로그인" />
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8">
       <h1 class="text-xl font-semibold text-slate-800 mb-6">로그인</h1>
       <form @submit.prevent="submit" class="space-y-4">
         <div>
@@ -88,6 +89,7 @@ function submit() {
         계정이 없으신가요?
         <Link href="/register" class="font-medium text-indigo-600 hover:text-indigo-500">회원가입</Link>
       </p>
+    </div>
     </div>
   </GuestLayout>
 </template>
