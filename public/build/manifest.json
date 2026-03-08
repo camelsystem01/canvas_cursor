@@ -1,0 +1,54 @@
+{
+  "_AppLayout.vue_vue_type_script_setup_true_lang-Bho908Lf.js": {
+    "file": "assets/AppLayout.vue_vue_type_script_setup_true_lang-Bho908Lf.js",
+    "name": "AppLayout.vue_vue_type_script_setup_true_lang",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-vefNCOmY.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/Pages/Dashboard.vue": {
+    "file": "assets/Dashboard-x6_sfyCq.js",
+    "name": "Dashboard",
+    "src": "resources/js/Pages/Dashboard.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_AppLayout.vue_vue_type_script_setup_true_lang-Bho908Lf.js"
+    ]
+  },
+  "resources/js/Pages/Editor.vue": {
+    "file": "assets/Editor-DWs-Bw7B.js",
+    "name": "Editor",
+    "src": "resources/js/Pages/Editor.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/Pages/Settings.vue": {
+    "file": "assets/Settings-BO3L1FYj.js",
+    "name": "Settings",
+    "src": "resources/js/Pages/Settings.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_AppLayout.vue_vue_type_script_setup_true_lang-Bho908Lf.js"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Dx5Gk4sq.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/Pages/Dashboard.vue",
+      "resources/js/Pages/Editor.vue",
+      "resources/js/Pages/Settings.vue"
+    ]
+  }
+}
